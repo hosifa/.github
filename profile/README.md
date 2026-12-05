@@ -18,13 +18,14 @@ HOS is designed for every kind of health facility: hospitals of class A to D, cl
 - **Hospital workflows:** registration, outpatient clinics, emergency, inpatient with bed maps, pharmacy, laboratory, radiology, cashier and medical records.
 - **National integrations:** BPJS Kesehatan (eligibility, SEP, hospital queue and Mobile JKN, claims) and SATUSEHAT (FHIR).
 - **Multi tenant:** one installation serves several health facilities, each with its own data, settings and users.
-- **Partner API:** a documented API with a developer portal, scoped credentials and sandbox environments.
+- **Partner API:** a documented API with a developer portal and scoped credentials.
 - **Bilingual:** the application for facility staff and its messages in Indonesian and English.
 
 ## Where HOS is going
 
 - Workflows and screens for clinics, puskesmas and doctor's practices, including BPJS primary care (P-Care).
 - Standalone laboratories and pharmacies.
+- A ready-to-use partner sandbox with test clients and test data.
 - More kinds of health facilities.
 
 ## Contact
