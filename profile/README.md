@@ -5,11 +5,11 @@
   </picture>
 </p>
 
-<p align="center"><b>HOS by Hosifa: the Healthcare Operating System for every kind of health facility.</b></p>
+<p align="center"><b>Hosifa OS: the healthcare operating system for every kind of health facility.</b></p>
 
 ## About Hosifa
 
-Hosifa builds **HOS (Healthcare Operating System)**: one system for the daily operations of a health facility, from services and information to finance and administration. The name Hosifa stands for **Healthcare Operations, Services, Information, Finance and Administration** (in Indonesian: *Operasional, Pelayanan, Informasi, Keuangan dan Administrasi Layanan Kesehatan*) and echoes *syifa*, the Arabic word for healing.
+Hosifa builds **Hosifa OS (HOS)**, a healthcare operating system: one system for the daily operations of a health facility, from services and information to finance and administration. The name Hosifa stands for **Healthcare Operations, Services, Information, Finance and Administration** (in Indonesian: *Operasional, Pelayanan, Informasi, Keuangan dan Administrasi Layanan Kesehatan*) and echoes *syifa*, the Arabic word for healing.
 
 HOS is designed for every kind of health facility: hospitals of class A to D, clinics, community health centres (puskesmas), laboratories and more. We started with hospitals. HOS is built for white label, so facilities and partners can run it under their own brand.
 
